@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.0",
   "releaseDate": "2026-12-28",
   "notes": "Initial release with Sales POS, GST Tax Invoice PDF, Repair Job Sheets, Offline UPI QR, Barcode/Rack #, Auto Backup & License Timer.",
   "downloadUrl": "https://drive.google.com/uc?export=download&id=1j1JXUfLmt9X0c6IqsN-4mpcC720c9W0M"
