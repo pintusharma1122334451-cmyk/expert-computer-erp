@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "releaseDate": "2026-12-28",
   "notes": "Initial release with Sales POS, GST Tax Invoice PDF, Repair Job Sheets, Offline UPI QR, Barcode/Rack #, Auto Backup & License Timer.",
   "downloadUrl": "https://raw.githubusercontent.com/pintusharma1122334451-cmyk/expert-computer-erp/main/ExpertComputerERP_Setup.exe"
